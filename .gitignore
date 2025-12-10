@@ -1,0 +1,85 @@
+###########################################
+# 1. DEPENDENCIAS Y MÓDULOS DEL ENTORNO
+###########################################
+
+# Node.js:
+# Directorio donde se instalan las dependencias (el más grande a ignorar).
+/node_modules
+
+# Logs de errores generados por npm/yarn.
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de cache de npm/yarn.
+.npm
+.eslintcache
+.stylelintcache
+
+###########################################
+# 2. ARCHIVOS GENERADOS (BUILD)
+###########################################
+
+# Node.js / TypeScript:
+# Archivos de mapas fuente de JavaScript.
+*.js.map
+
+# Carpetas de output de compilación (si usas TypeScript o Babel).
+/dist
+/build
+/out
+/es
+/coverage
+
+# Frontend (React/Vite/Webpack):
+# Carpeta de salida por defecto para muchos bundlers/frameworks.
+/public/build
+/www
+/storybook-static
+
+# Vite/Next.js/etc. cache
+.vite
+.next
+
+###########################################
+# 3. SECRETOS Y VARIABLES DE ENTORNO (CRUCIAL)
+###########################################
+
+# Archivos que contienen contraseñas de bases de datos, claves API, etc.
+# NUNCA deben subirse a un repositorio público.
+.env
+.env.*
+!.env.example # Permitir el ejemplo para que otros sepan qué variables necesitan.
+
+# Clave de seguridad de Heroku
+# .env.local
+
+###########################################
+# 4. ENTORNO DE DESARROLLO (IDE / OS)
+###########################################
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Visual Studio Code (VS Code):
+# Ignora el historial de espacio de trabajo y la configuración personal.
+.vscode/settings.json
+.vscode/extensions.json
+.vscode/launch.json
+.vscode/tasks.json
+.history
+
+# WebStorm / JetBrains IDEs:
+.idea
+
+# Varios (si usas Docker)
+.dockerignore
+
+###########################################
+# 5. Testing & CI
+###########################################
+/cypress/videos
+/cypress/screenshots
